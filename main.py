@@ -39,6 +39,7 @@ app=FastAPI(
     )
 
 origins = [
+    "https://pankaj-portfolio-mwj4.onrender.com",
     "http://localhost:5173",
     "http://170.2.2.219:5173",
 ]
